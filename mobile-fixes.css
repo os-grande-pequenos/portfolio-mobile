@@ -61,11 +61,12 @@
   .warp-transition:before{display:block!important;content:"";position:absolute;z-index:-1;inset:-20%;background:radial-gradient(circle at 50% 38%,rgba(47,84,112,.28),transparent 28%),radial-gradient(circle at 65% 55%,rgba(76,47,143,.24),transparent 34%),#030611;filter:blur(10px)}
   .loading-route{top:38%!important;left:8vw!important;right:8vw!important}
   .loading-ship{top:38%!important;left:50%!important;width:150px!important;height:96px!important}
-  .loading-copy{top:53%!important;width:88vw!important;gap:8px!important}
-  .loading-copy strong{font-size:12px!important}
-  .recruiter-messages{height:26px!important;margin-top:9px!important}
+  .loading-copy{top:52%!important;width:88vw!important;display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important}
+  .loading-copy>span{display:block!important;width:100%!important;min-height:15px!important;margin:0 0 7px!important;line-height:15px!important;text-align:center!important}
+  .loading-copy>strong{display:block!important;width:100%!important;min-height:20px!important;margin:0 0 10px!important;font-size:12px!important;line-height:20px!important;text-align:center!important}
+  .recruiter-messages{display:block!important;width:100%!important;height:28px!important;margin:0!important}
   .recruiter-messages small{font-size:8px!important;line-height:1.5!important;padding:0 14px}
-  .loading-copy:after{width:160px!important;margin-top:25px!important}
+  .loading-copy:after{display:block!important;flex:0 0 auto!important;width:160px!important;margin-top:20px!important}
 }
 @media(max-width:380px){
   .chapter{padding-left:15px!important;padding-right:15px!important}
