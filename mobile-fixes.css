@@ -56,6 +56,16 @@
 
   .launch-screen{height:100dvh!important;min-height:100dvh!important;padding:18px!important}
   .launch-copy{max-height:calc(100dvh - 28px)}
+
+  .warp-transition{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;background:#030611!important;isolation:isolate;overflow:hidden!important}
+  .warp-transition:before{display:block!important;content:"";position:absolute;z-index:-1;inset:-20%;background:radial-gradient(circle at 50% 38%,rgba(47,84,112,.28),transparent 28%),radial-gradient(circle at 65% 55%,rgba(76,47,143,.24),transparent 34%),#030611;filter:blur(10px)}
+  .loading-route{top:38%!important;left:8vw!important;right:8vw!important}
+  .loading-ship{top:38%!important;left:50%!important;width:150px!important;height:96px!important}
+  .loading-copy{top:53%!important;width:88vw!important;gap:8px!important}
+  .loading-copy strong{font-size:12px!important}
+  .recruiter-messages{height:26px!important;margin-top:9px!important}
+  .recruiter-messages small{font-size:8px!important;line-height:1.5!important;padding:0 14px}
+  .loading-copy:after{width:160px!important;margin-top:25px!important}
 }
 @media(max-width:380px){
   .chapter{padding-left:15px!important;padding-right:15px!important}
