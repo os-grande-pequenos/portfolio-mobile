@@ -41,8 +41,8 @@
   transition:.3s;
 }
 .journey .timeline-item:hover{transform:translateY(-5px);border-color:rgba(114,230,225,.3);background:linear-gradient(145deg,rgba(16,23,39,.9),rgba(7,11,21,.82))}
-.journey .timeline-item:first-child{border-color:rgba(114,230,225,.3);box-shadow:0 25px 65px rgba(27,111,119,.09)}
-.journey .timeline-item:first-child:before{
+.journey .timeline-item:last-child{border-color:rgba(114,230,225,.3);box-shadow:0 25px 65px rgba(27,111,119,.09)}
+.journey .timeline-item:last-child:before{
   content:"ATUAL · 2026";
   position:absolute;
   right:19px;top:18px;
